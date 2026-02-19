@@ -14,6 +14,7 @@ A full stack app that can:
 
 
 🏗️ TECH STACK
+
 Frontend
 
 React
